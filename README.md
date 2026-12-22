@@ -56,3 +56,7 @@ The setup guide with screenshots is at [plandalf.com/docs/websites/kirby](https:
 Run `composer test` with PHP 8.4, Composer, Node.js and curl. It installs two throwaway Kirby sites under `.sandbox/` the first time.
 
 [MIT licence](LICENSE) for the plugin. Kirby has its own [licence](https://getkirby.com/license).
+
+## Test before you sell
+
+Test needs your site's address in Plandalf under **Settings → Advanced → Test domains**, and a Stripe test account. Without both, buyers get a live checkout even when the mode is Test. Look for the yellow **Test mode** strip before you pay with a test card. See [Test mode](https://plandalf.com/docs/get-started/test-mode).
