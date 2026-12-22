@@ -1,0 +1,5 @@
+tests export-ignore
+sandbox.sh export-ignore
+.php-cs-fixer.dist.php export-ignore
+store export-ignore
+STORE.md export-ignore

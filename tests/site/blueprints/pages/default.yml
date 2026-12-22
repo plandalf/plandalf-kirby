@@ -1,0 +1,6 @@
+title: Page
+fields:
+  text:
+    type: textarea
+  builder:
+    type: blocks

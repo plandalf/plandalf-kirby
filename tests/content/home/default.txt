@@ -1,0 +1,15 @@
+Title: Plandalf
+
+----
+
+Text:
+
+(plandalf-buy: workshop label: Book now class: btn primary frame: slideout size: large timer: friday)
+
+(plandalf-inline: workshop)
+
+(plandalf-timer: friday frame: banner)
+
+----
+
+Builder: [{"type":"plandalf-buy","id":"button","content":{"slug":"course","label":"Join","frame":"bottom"}},{"type":"plandalf-inline","id":"inline","content":{"slug":"course"}},{"type":"plandalf-timer","id":"timer","content":{"slug":"sunday","frame":"bar"}}]

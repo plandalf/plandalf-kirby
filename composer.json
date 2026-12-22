@@ -1,0 +1,10 @@
+{
+  "name": "plandalf/kirby-plandalf",
+  "description": "Plandalf Buy buttons, inline Checkouts and Deadline timers for Kirby",
+  "type": "kirby-plugin",
+  "license": "MIT",
+  "authors": [{"name": "Plandalf", "homepage": "https://plandalf.com"}],
+  "require": {"getkirby/composer-installer": "^1.2"},
+  "extra": {"kirby": {"compatible": "^5.0 || ^6.0"}},
+  "scripts": {"test": "sh tests/run.sh"}
+}
